@@ -27,8 +27,9 @@ Working on **MONALISA**, a computational framework for multi-objective antibody 
 ### Technical Skills & Focus
 
 - **Languages:** `Python` · `Java` · `C` · `JavaScript` · `TypeScript` · `SQL` · `HTML` · `CSS`
-- **Deep Learning & AI:** `Neural Networks` · `Transformers & Attention` · `Reinforcement Learning` · `CNNs & Computer Vision` · `GNNs` · `Diffusion Models` · `Foundation & Protein Language Models` · `Multi-Objective Optimization`
-- **Frameworks, Systems & Compute:** `PyTorch` · `Hugging Face` · `OpenCV` · `scikit-image` · `FastAPI` · `React` · `Next.js` · `Streamlit` · `PostgreSQL` · `Docker` · `Linux` · `NVIDIA H200 / A100 GPUs`
+- **Deep Learning:** `Neural Networks` · `Transformers & Attention` · `CNNs & Computer Vision` · `GNNs` · `Diffusion Models` · `Foundation & Protein Language Models`
+- **Machine Learning & AI:** `Reinforcement Learning` · `Supervised & Unsupervised Learning` · `Metric Learning` · `Ensemble Methods` · `Feature Engineering` · `Multi-Objective Optimization` · `AI Agents & Tool Use` · `Model Evaluation`
+- **Frameworks, Systems & Compute:** `PyTorch` · `Hugging Face` · `OpenCV` · `scikit-image` · `FastAPI` · `React` · `Next.js` · `Streamlit` · `PostgreSQL` · `MongoDB` · `Docker` · `Linux` · `NVIDIA H200 / A100 GPUs`
 
 ---
 
