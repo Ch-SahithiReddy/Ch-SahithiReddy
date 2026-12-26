@@ -33,4 +33,4 @@ Working on **MONALISA**, a computational framework for multi-objective antibody 
 
 ---
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/sahithi-reddy-chalamalla-540007327)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/sahithi-reddy-chalamalla)
